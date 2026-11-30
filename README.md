@@ -5,7 +5,7 @@
 <h3 align="center">A small full-stack notes app where the database — not the UI — decides who can read a note.</h3>
 
 <p align="center">
-  <a href="https://notes-app-six-murex.vercel.app"><strong>Live demo</strong></a>
+  <strong>Hosted demo inactive · see the screenshots and local setup below</strong>
   ·
   <a href="#getting-started">Getting started</a>
   ·
@@ -17,7 +17,7 @@
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-Auth%20%2B%20Postgres-3ECF8E?logo=supabase&logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white">
-  <img alt="Deployed on Vercel" src="https://img.shields.io/badge/hosting-static%20preview%20unavailable-64748b">
+  <img alt="Hosted demo inactive" src="https://img.shields.io/badge/demo-inactive-64748b">
 </p>
 
 ---
