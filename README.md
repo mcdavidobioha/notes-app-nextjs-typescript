@@ -1,3 +1,5 @@
+# Notes App — Next.js and Supabase
+
 <p align="center">
   <img src="docs/banner.png" alt="Notes App — Next.js 16, Supabase Auth and PostgreSQL Row Level Security" width="100%">
 </p>
